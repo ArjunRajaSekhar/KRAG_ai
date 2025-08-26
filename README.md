@@ -235,3 +235,15 @@ echo "HUGGINGFACEHUB_API_TOKEN=hf_..." > .env
 streamlit run app.py
 # Upload .txt files in the sidebar, then ask questions.
 ```
+
+# Preview
+<img width="2550" height="1402" alt="image" src="https://github.com/user-attachments/assets/e67a53f5-9440-4a34-a892-97864ccc7bec" />
+<img width="2516" height="1390" alt="image" src="https://github.com/user-attachments/assets/9b666996-6d46-4d86-895c-63d40bfe7e1e" />
+<img width="2516" height="1408" alt="image" src="https://github.com/user-attachments/assets/b8fe5e20-f2ae-4398-9157-5758fbdf29e0" />
+
+
+
+
+
+
+
